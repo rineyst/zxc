@@ -60,7 +60,7 @@ main {
   margin-top: 10px;
   width: 100%;
   padding: 10px;
-  background: #6eb1c5;
+  background: #000000;
   color: white;
   border: none;
   border-radius: 5px;
@@ -132,4 +132,5 @@ main {
   position: relative;
   display: inline-flex;
   align-items: center;
+
 }
