@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The body care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Домашний Магазин</h1>
+  <nav>
+    <a href="#catalog">Каталог</a>
+    <a href="#about">О нас</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+ <button id="cart-btn" class="cart-btn">
+  🛒
+  <span id="cart-count" class="badge">0</span>
+</button>
+</header>
+
+<main>
+  <section id="catalog">
+    <h2>Каталог товаров</h2>
+    <div class="products">
+
+      <div class="product-card">
+        <img src="media/butter.webp" alt="">
+        <h3>Body butter</h3>
+        <p>Питательное масло Coconut для сухой кожи тела </p>
+        <p class="price">4 852 ₽</p>
+        <button class="add-btn" data-id="1" data-name="butter" data-price="4 852">В корзину</button>
+      </div>
+
+      <div class="product-card">
+        <img src="media/gel.webp" alt="">
+        <h3>Shower gel</h3>
+        <p>Кремовый гель для душа Almond Milk для сухой и чувствительной кожи</p>
+        <p class="price">2450 ₽</p>
+        <button class="add-btn" data-id="2" data-name="gel" data-price="2450">В корзину</button>
+      </div>
+
+      <div class="product-card">
+        <img src="media/shampoo.webp" alt="">
+        <h3>shampoo</h3>
+        <p>Питательный шампунь Banana для сухих и непослушных волос.</p>
+        <p class="price">2590 ₽</p>
+        <button class="add-btn" data-id="3" data-name="shampoo" data-price="2590">В корзину</button>
+      </div>
+
+      <div class="product-card">
+        <img src="media/soap.webp" alt="">
+        <h3>Soap</h3>
+        <p>Нежное мыло для очищения лица и тела </p>
+        <p class="price">1590 ₽</p>
+        <button class="add-btn" data-id="3" data-name="soap" data-price="1590">В корзину</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>О нас</h2>
+    <p>Мы продаём товары для дома по доступным ценам.</p>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <p>Тел: +7 999 123-45-67</p>
+    <p>Email: shop@example.com</p>
+  </section>
+</main>
+
+
+<!-- Модальное окно корзины -->
+<div id="cart-modal" class="modal hidden">
+  <div class="modal-content">
+    <button id="close-cart" class="close">&times;</button>
+    <h2>Ваша корзина</h2>
+    <div id="cart-items"></div>
+    <p class="total">Итого: <span id="total-price">0 ₽</span></p>
+    <button id="checkout-btn" class="checkout">Оформить заказ</button>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Домашний Магазин</p>
+</footer>
+
+
+<script src="qwe.js"></script>
+</body>
+</html>
